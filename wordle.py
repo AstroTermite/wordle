@@ -141,7 +141,7 @@ def play():
         # update keyboard
         priority = {"green": 3, "yellow": 2, "gray": 1}
         for ch, color in zip(raw, colors):
-            if priority[color] > priority.get(used.get(ch, "gray"), 0):
+            if priority[color] > priority.get(used.get(ch), 0):
                 used[ch] = color
 
         if raw == answer:
